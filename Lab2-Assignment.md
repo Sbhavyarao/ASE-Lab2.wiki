@@ -1,14 +1,16 @@
 # Introduction:
 * Created a Web application which gives hourly weather humidity, temperature, wind speed, pressure details of cites using there Zip Code/City id.
 
-Objective:
-Create a web application using HTML, CSS, Angular and Bootstrap.
-Features:
-•	User can search by zip code or city id.
-•	User can view the details like humidity, temperature, wind speed, pressure etc.
-•	Validation of the input fields.
-Implementation:
-1)	Created an angular project in WebStorm IDE. By default, “app” component will be created.
+# Objective:
+* Create a web application using HTML, CSS, Angular and Bootstrap.
+
+# Features:
+* User can search by zip code or city id.
+* User can view the details like humidity, temperature, wind speed, pressure etc.
+* Validation of the input fields.
+
+# Implementation:
+1. Created an angular project in WebStorm IDE. By default, “app” component will be created.
  
 2)	Created input tags and binded them using “ngmodel”.In order to bind we imported “formModule”  in app.module.ts file.
  
